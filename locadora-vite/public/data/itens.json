@@ -1,0 +1,10 @@
+[
+  {"nome":"Mesa Redonda Branca","categoria":"Mesas","descricao":"Mesa redonda para 8 pessoas, acompanha toalha.","preco":"a partir de R$ 35","foto":"","destaque":"sim"},
+  {"nome":"Mesa Retangular","categoria":"Mesas","descricao":"Mesa de 2,20m, ideal para buffet e doces.","preco":"a partir de R$ 30","foto":"","destaque":""},
+  {"nome":"Cadeira Tiffany Dourada","categoria":"Cadeiras","descricao":"Cadeira elegante para casamentos e debutantes.","preco":"R$ 8 / unidade","foto":"","destaque":"sim"},
+  {"nome":"Cadeira Plástica Branca","categoria":"Cadeiras","descricao":"Prática e resistente para qualquer evento.","preco":"R$ 3 / unidade","foto":"","destaque":""},
+  {"nome":"Painel Redondo Unicórnio","categoria":"Temas","descricao":"Painel com arco de balões e base inclusa.","preco":"a partir de R$ 120","foto":"","destaque":"sim"},
+  {"nome":"Kit Festa Infantil 30 pessoas","categoria":"Kits","descricao":"Mesa, painel, 30 cadeiras e toalhas.","preco":"a partir de R$ 450","foto":"","destaque":"sim"},
+  {"nome":"Pula-pula 3m","categoria":"Brinquedos","descricao":"Com monitor durante o evento.","preco":"R$ 150 / dia","foto":"","destaque":""},
+  {"nome":"Caixa de Som com Microfone","categoria":"Som","descricao":"Caixa amplificada com 2 microfones sem fio.","preco":"R$ 90 / dia","foto":"","destaque":""}
+]
